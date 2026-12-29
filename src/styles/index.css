@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:#F8FAFC;--side:#fff;--card:#fff;--line:#E2E8F0;--ink:#172033;--muted:#64748B;--accent:#635BDB;--onaccent:#fff;color-scheme:light}
+.dark{--bg:#0D1117;--side:#111827;--card:#161B22;--line:#273244;--ink:#F1F5F9;--muted:#94A3B8;--accent:#8B83FF;--onaccent:#0D1117;color-scheme:dark}
+@layer base{body{@apply bg-bg text-ink font-sans text-sm transition-colors}:focus-visible{@apply outline outline-2 outline-accent}}
+@layer components{.btn{@apply inline-flex items-center justify-center gap-2 rounded-md border border-line bg-card px-3 py-1.5 font-medium hover:border-accent disabled:opacity-50}.primary{@apply border-accent bg-accent text-onaccent hover:opacity-90}.field{@apply w-full rounded-md border border-line bg-card px-3 py-2}.panel{@apply rounded-lg border border-line bg-card p-4}}
+.yRemoteSelection{background:rgba(99,91,219,.25)}.yRemoteSelectionHead{position:absolute;border-left:2px solid var(--accent);height:100%}
